@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Иван Иванов — веб-разработчик</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">И.И.</a>
+    <nav class="nav" id="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Веб-разработчик</h1>
+      <p>Сайты, вёрстка, интерфейсы.</p>
+      <a href="#contacts" class="btn">Связаться</a>
+    </section>
+
+    <section id="about" class="section">
+      <h2>Обо мне</h2>
+      <p>Пишу на HTML, CSS и JavaScript.</p>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Проекты</h2>
+      <div class="grid">
+        <article class="card"><h3>Лендинг</h3><p>Адаптив, анимации.</p></article>
+        <article class="card"><h3>Калькулятор</h3><p>Чистый JS.</p></article>
+        <article class="card"><h3>Блог</h3><p>Тёмная тема.</p></article>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <h2>Контакты</h2>
+      <form id="form">
+        <input type="text" name="name" placeholder="Имя" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" placeholder="Сообщение" required></textarea>
+        <button type="submit" class="btn">Отправить</button>
+        <p id="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Иван Иванов</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
